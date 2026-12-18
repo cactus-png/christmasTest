@@ -4,7 +4,7 @@
 // ==========================================
 
 // Change your password here:
-const PASSWORD = "Christmas2026";
+const PASSWORD = "Seagull";
 
 
 // ==========================================
